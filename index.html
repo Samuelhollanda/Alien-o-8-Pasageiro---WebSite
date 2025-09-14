@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <link href="styles.css" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalho sobre cinema Vinícius</title>
+</head>
+
+<body>
+    <main>
+        <h1>ALIEN, O 8° PASSAGEIRO</h1>
+        <div class="container">
+            <!-- NOTAS & REVIEWS -->
+            <div class="notas">
+                <h2>AVALIAÇÕES</h2>
+                <p><mark class="imdb"><a href="https://www.imdb.com/pt/title/tt0078748" target="_blank"
+                            rel="noopener">IMDb:</a></mark><br>8.5/10</p>
+                <meter id="notafilme" min="0" max="10" low="4" high="7" optimum="10" value="8.5"></meter>
+                <p><mark class="rt"><a href="https://www.rottentomatoes.com/m/alien" target="_blank"
+                            rel="noopener">Rotten Tomatoes:</a></mark> 93%/100%</p>
+                <progress id="notafilme-rt" min="0" max="100" low="40" high="70" optimum="100" value="93"></progress>
+                <p><mark class="mc"><a href="https://www.metacritic.com/movie/alien-1979" target="_blank"
+                            rel="noopener">Meta Critic:</a></mark><br>89/100</p>
+                <progress id="notafilme-mc" min="0" max="100" low="40" high="70" optimum="100" value="89"></progress>
+            </div>
+            <!-- POSTER -->
+            <div class="posterimg">
+                <img class="poster"
+                    src="https://m.media-amazon.com/images/M/MV5BN2NhMDk2MmEtZDQzOC00MmY5LThhYzAtMDdjZGFjOGZjMjdjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                    alt="Poster do filme Alien">
+                <figcaption>Poster original do filme.</figcaption>
+            </div>
+            <!-- TRAILER -->
+            <div class="trailerdiv">
+                <embed class="trailer" src="https://www.youtube.com/embed/4lRNBd8Vook?si=Wja2XNedQ-bCpEGB"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></embed>
+                <!-- SINOPSE -->
+                <div class="caixasinopse">
+                    <details class="sinopse">
+                        <summary><strong>SINOPSE</strong></summary>
+                        <p>A tripulação do cargueiro interestelar Nostromo é despertada no meio da viagem para casa por
+                            estranhos sinais de socorro vindos de uma nave alienígena em um
+                            planeta aparentemente deserto. Enquanto a equipe investiga, um dos tripulantes é atacado por
+                            um organismo, que leva o embrião de um alienígena para
+                            dentro da Nostromo. Na espaçonave, a medonha criatura começa a crescer em um ritmo frenético
+                            e persegue de forma implacável todos os tripulantes.</p>
+                    </details>
+                </div>
+                <!-- FICHA TÉCNICA -->
+                <div class="fichatecnica">
+                    <details class="ficha">
+                        <summary><strong>FICHA TÉCNICA</strong></summary>
+                        <p><b>ANO DE LANÇAMENTO:</b> <time>1979</time>.<br><b>CLASSIFICAÇÃO:</b> 16
+                            anos.<br><b>DURAÇÃO:</b> 1h 57min.<br><b>GENÊRO:</b> Terror, Ficção Científica.
+                            <br><b>ESTÚDIO:</b> 20th Century Fox.<br><b>DIRETOR:</b> Ridley Scott.
+                            <br><b>ELENCO:</b> Tom Skerritt, Sigourney Weaver, Veronica Cartwright, Harry Dean Stanton,
+                            John Hurt, Ian Holm, Yaphet Kotto, Helen Horton.
+                        </p>
+                    </details>
+                </div>
+                <!-- ENTREVISTA COM DIRETOR -->
+                <section class="entrevistadiretor">
+                    <video class="videoentrevista" width="420" height="240" controls>
+                        <source src="media/entrevista.mp4" type="video/mp4">
+                        <track src="media/legenda.vtt" kind="subtitles" srclang="pt" label="Portugues" default>
+                    </video>
+                    <p><b>Entrevista com Ridley Scott sobre como foi dirigir o filme.</b></p>
+                </section>
+
+                <!-- TRILHA SONORA MARCANTE-->
+                <section class="trilhasonora">
+                    <audio controls>
+                        <source src="media/trilha.mp3" type="audio/mpeg">
+                    </audio>
+                    <p><b>Trilha sonora principal do filme</b></p>
+                </section>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

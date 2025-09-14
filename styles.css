@@ -1,0 +1,174 @@
+CSS
+
+body {
+    background-color: rgb(101, 128, 47);
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    background-color: black;
+    color: rgb(255, 255, 255);
+    font-size: 80px;
+    padding: 16px;
+    margin: 0 0 15px 0;
+}
+
+h2 {
+    margin: 0 0 20px 0;
+    font-size: 40px;
+    color: white
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    margin: 20px;
+}
+
+.notas {
+    font-size: 35px;
+    width: 300px;
+    background-color: rgb(0, 0, 0);
+    padding: 20px;
+    border-radius: 5px;
+    border: 2px solid rgb(0, 0, 0);
+}
+
+.notas p {
+    margin: 0; 
+    font-family: Impact, 'Arial Narrow Bold', serif;
+    color: white;
+}
+
+.notas meter {
+    width: 140px;
+    height: 35px;
+    margin: 5px 0 15px 0; 
+}
+
+.notas progress {
+    width: 300px;
+    height: 35px;
+    margin: 5px 0 15px 0; 
+    background-color: green;
+}
+
+
+mark a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.7s ease;
+}
+
+mark a:hover {
+    color: blue;
+    cursor: pointer;
+}
+
+.rt, .imdb, .mc {
+    padding: 3px;
+    border-radius: 2px;
+}
+
+.rt{
+    background-color: red;
+    color: white;
+}
+
+.mc {
+    background-color: black;
+    color:white;
+    border: 2px solid yellow
+}
+
+.posterimg {
+    text-align: center;
+    width: 450px;
+}
+
+.poster {
+    width: 100%;
+    display: block;
+    margin-bottom: 8px;
+    box-shadow: 8px 10px 9px rgba(0, 0, 0, 0.3);
+    border-radius: 1%;
+}
+
+figcaption {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    margin-top: 5px;
+    font-size: 1rem;
+}
+
+.trailerdiv {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 450px;
+}
+
+.trailer {
+    display: block;
+    width: 100%;
+    height: 260px;
+    border: 0;
+    margin-bottom: 15px;
+}
+
+.caixasinopse {
+    background: rgb(0, 0, 0);
+    border: 2px solid black;
+    padding: 15px;
+    border-radius: 8px;
+    width: 100%;
+    color: white
+}
+
+.caixasinopse p {
+    text-align:justify;
+}
+
+.fichatecnica {
+    background: rgb(0, 0, 0);
+    border: 2px solid black;
+    padding: 15px;
+    border-radius: 8px;
+    width: 100%;
+    margin: 5px;
+    color: white;
+    margin-bottom: 16px;
+}
+
+.ficha b {
+    font-size:22px;
+}
+
+.videoentrevista {
+    margin-top: 8px
+}
+
+.entrevistadiretor {
+    background-color: black;
+    padding: 0 10px 20px 10px;
+    border-radius: 12px;
+}
+
+.entrevistadiretor p {
+    text-align: center;
+    color: white;
+    margin: 0;
+}
+
+.trilhasonora {
+    background-color: black;
+    color: white;
+    text-align: center;
+    border-radius: 12px;
+    padding: 10px;
+    margin-top: 5px;
+}
